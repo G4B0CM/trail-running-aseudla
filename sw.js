@@ -1,5 +1,5 @@
 /* Guarda la guía en el teléfono la primera vez que se abre, para usarla sin señal en el parque. */
-const CACHE = "trail-aseudla-v1";
+const CACHE = "trail-aseudla-v2";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./ruta_trail_start.gpx"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
